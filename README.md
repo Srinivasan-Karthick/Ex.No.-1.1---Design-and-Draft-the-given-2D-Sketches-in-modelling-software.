@@ -1,4 +1,9 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+## DATE: 05-10-2026
+
+## NAME: SRINIVASAN.K
+
+## REF NO.: 26018349
 
 ## AIM
 
@@ -13,36 +18,69 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+Step 1
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+Draw a vertical line extending 65 mm above the centre point and another vertical line 
+extending 50 mm below the centre point. 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Draw two concentric circles of diameter 66 mm and 40 mm at the centre point 
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+<img width="305" height="516" alt="image" src="https://github.com/user-attachments/assets/8696bf78-0641-4631-bcb7-d466bcd9ddec" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+Step 2
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+At the 65 mm point from the centre, draw two concentric circles of diameter 20 mm and 32 
+mm.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+At the 50 mm point from the centre, draw two concentric circles of diameter 10 mm and 20 
+mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+Draw two more circles of diameter 20 mm and 14 mm on the left and right centre points. 
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+These centres are located 47 mm to the left and right of the vertical centre line and 26 mm 
+below the origin.
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+Step 3
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+Draw two circles of diameter 128 mm and 40 mm and apply suitable Tangent constraints 
+with the other circles to obtain a smooth profile.
 
+Draw another two circles of diameter 40 mm and 50 mm and apply suitable Tangent 
+constraints with the neighbouring circles to complete the curve, as shown below
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="332" height="445" alt="image" src="https://github.com/user-attachments/assets/146665f1-dfe7-419a-a32b-35e815779f91" />
 
-## OUTPUT
+Step 4
 
+Draw a 12 mm diameter circle on the 66 mm circle and use the Circular Pattern command to 
+create 6 copies of it.
 
-## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+Use the Trim command to remove the excess portions of the sketch
+
+<img width="252" height="432" alt="image" src="https://github.com/user-attachments/assets/5ef4d5ef-d88f-426f-8654-5789ec7906f7" />
+
+Step 5
+
+Select the portions of the sketch to be mirrored, choose the centre line as the mirror line, and 
+mirror them.
+
+Once the sketch is complete, click Finish Sketch and extrude the profile by a distance of -20 
+mm
+
+<img width="435" height="400" alt="image" src="https://github.com/user-attachments/assets/88bec4ae-0101-437e-acfc-2226fbd593c7" />
+
+Step 6
+
+After the 3D model is created, go to Design, choose Drawing and select From Design. Place 
+the front view, top view, side view and isometric view on the sheet, and then add the 
+dimensions
+
+<img width="345" height="702" alt="image" src="https://github.com/user-attachments/assets/07a41f3c-1ba7-4b0a-a201-ff83f9d4c73f" />
+
+## SKETCHES
+
+<img width="492" height="492" alt="image" src="https://github.com/user-attachments/assets/215ac3e2-8aa0-45b7-906a-97cc36316a48" />
+
+## OUTPUT:
+
+<img width="1031" height="720" alt="image" src="https://github.com/user-attachments/assets/99dd9b68-feeb-4845-b347-7f2e6c1b9b0e" />
